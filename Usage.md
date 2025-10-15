@@ -25,6 +25,8 @@ How Exactly do all of these Parts tie together for one workflow ?
 [Add or Edit Function ](#EditAdd_Section) 
 
 
+[Adding Documentation ](#DocU_Section) 
+
 ***
 
 
@@ -69,6 +71,55 @@ How Exactly do all of these Parts tie together for one workflow ?
 
 <img width="115" height="283" alt="image" src="https://github.com/user-attachments/assets/8859605c-6365-4744-ad5f-803a774b413a" />
 
+
+
+***
+
+
+
+# Adding Documentation to Functions
+
+
+<a name="DocU_Section"></a>
+
+
+Adding Documentation to functions can be done with relative ease. 
+
+
+1. Say you have some function 
+
+
+<img width="851" height="361" alt="image" src="https://github.com/user-attachments/assets/a7304bbe-a386-4a12-a5aa-c359f3e206b7" />
+
+
+
+2. Right Click Function and Print as PDF. 
+
+
+<img width="434" height="528" alt="image" src="https://github.com/user-attachments/assets/ea7e859f-3590-4b02-a925-a516ecd0ce7f" />
+
+
+
+<img width="534" height="312" alt="image" src="https://github.com/user-attachments/assets/b6583f5f-b453-49ff-b835-a248424fc5b7" />
+
+
+
+
+3. When Prompted to Save PDF , Navigate to Git_Repository (local) and store in User Documentation Folder under relevent section. 
+
+
+<img width="1041" height="362" alt="image" src="https://github.com/user-attachments/assets/300fff97-aab7-426a-ad68-d4b7d31af935" />
+
+
+4. *IMPORTANT when saving the PDF's for the relevent functions , the names should match fully. 
+
+<img width="397" height="265" alt="image" src="https://github.com/user-attachments/assets/1211f8da-768f-4882-98a8-af9fc5a7579e" />
+
+here Function is Called **SAMPLE_FUNCTION[FC1] 
+
+<img width="750" height="188" alt="image" src="https://github.com/user-attachments/assets/9ca110b9-4c23-4e2a-9c85-a40e17b68b88" />
+
+PDF saved as SAMPLE_FUNCTION.pdf under "Functions" section of UserDocumentation Folder. 
 
 
 ------
