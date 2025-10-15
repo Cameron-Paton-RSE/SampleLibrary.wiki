@@ -23,7 +23,43 @@ Welcome to the **SampleLibrary** wiki!
 
 
 ***
+# Required Software 
 
+
+
+GIT
+
+<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/bd0a5649-5c7e-43a6-bc95-7bd197753eed" />
+
+
+GITHUB ( Browser ) 
+
+<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/791c7103-cde8-463b-8b16-42ecc3f8b278" />
+
+
+GITHUB (Desktop) 
+
+<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/5ff65e52-ed49-4f66-b92f-faadefb33f7d" />
+
+
+
+TIA PORTAL (V19 Used here) 
+
+<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/bd6ec791-1cd1-4e6d-9845-386ab33ca8c8" />
+
+
+
+TIA PORTAL VCI CONNECTOR ( Add-In) 
+
+<img width="104" height="104" alt="image" src="https://github.com/user-attachments/assets/dee9a5b8-003c-465e-a755-23a956928983" />
+
+
+
+
+
+
+
+***
 
 Month    | Progress                                          | Next Steps
 :------- | :------:                                          | -------:
