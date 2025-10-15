@@ -239,6 +239,18 @@ Required setup from withing the TIA Portal Application
 
 
 
+8.  Extra Step - Setting Location of User Defined Documentation. 
+
+Navigate to Settings in TIA portal and Under general select relevant path for User Documentation. 
+
+
+<img width="855" height="320" alt="image" src="https://github.com/user-attachments/assets/b0fd7232-fa8c-4f7d-9fdb-606088989b4d" />
+
+
+
+
+
+
 ***
 
 # Example Workflow - Full Project 
