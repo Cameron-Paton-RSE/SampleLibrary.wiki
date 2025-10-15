@@ -16,7 +16,7 @@ Ross Shire Engineering
 ---
 
 > 🏢 **Ross-Shire Engineering**  
-> 👤 **Author:** [Cameron Paton](https://github.com/uate Control Systems Engineer   
+> 👤 **Author:** [Cameron Paton](https://github.com/[Cameron-Paton-RSE](https://github.com/Cameron-Paton-RSE)
 > 🗓️ **Last updated:** _October 2025_
 
 ---
