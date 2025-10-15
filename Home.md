@@ -10,16 +10,20 @@ Welcome to the **SampleLibrary** wiki!
 # Wiki Page Links 
 
 
-[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)
+[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki) :book:
 
 [Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background
-)
+) :memo:
 
 
-[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
+[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page) :scroll:
 
 
-[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)
+[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)  :factory:
+
+[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage) :house_with_garden:
+
+
 
 
 ***
