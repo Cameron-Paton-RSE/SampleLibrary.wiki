@@ -6,6 +6,7 @@ Website for Hosting Live Library
 [Desired Features ](#Features_Section) ✔️ 
 [Performance Goals ](#Performance_Section) ✔️
 [Look and Feel of Website ](#Look_Section) ✔️ 
+[Site Architecture ](#Site_Section) ✔️
 
 
 ***
@@ -90,3 +91,41 @@ Custom Domain ( So Can be added to RSE Intranet )
 # Look and Feel of Website
 
 <a name="Look_Section"></a>
+
+
+
+From Investigating the website of competitors , I was able to Make a List of Positives and Negative Features. 
+
+
+| Website Name | Positives | Negatives |
+|:-----------|:---:|-----------:|
+| Cold Curve Electrical Design | Downloads Page, Blog Section, Case Studies |Design and Feel , Branding , Image Quality and Formatting |
+| Booth Welsh | Style and Feel, Recent News Section,Footer Bar Animations, Navigation , Hover Effects | Very Similar to Existing RSE Website |
+| M Group | Interactive Elements, Animations on Load, Sort Categories (News and Insights) | Doesnt Match RSE Brand. Very Cold looking |
+| B-Gen | Cerfitifactions and Registrations Section, What Our Clients Say section | Also Very clinical |
+| RSE Control Systems | Map of locations, Nice Animations and Feels Slick | Not a lot of Branding, No Navigation, Doesnt Feel "RSE" |
+
+
+# Desired Style 
+
+Should feel Similar to the RSE Website , Sleek and Modern , RSE Blue , Branding and Past Project Photos and Graphics. 
+
+
+<img width="930" height="366" alt="image" src="https://github.com/user-attachments/assets/5e071494-5c9b-43a5-8b5a-2fc711eb592f" />
+
+
+Interactable Buttons and Links
+
+Automatic Screen Adjustment ( For Non Standard Screen Size )  
+
+Should Feel Robust and Worth Using
+
+***
+
+
+
+# Site Architecture
+
+<a name="Site_Section"></a>
+
+
