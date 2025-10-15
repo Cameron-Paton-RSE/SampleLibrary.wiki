@@ -16,7 +16,7 @@ How Exactly do all of these Parts tie together for one workflow ?
 [Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)
 
 
-***
+
 
 ----
 
@@ -30,6 +30,8 @@ How Exactly do all of these Parts tie together for one workflow ?
 [Update Online Repo from Inside TIA](#Update1_Section) 
 
 [Update Online Repo from GitHub Desktop](#Update2_Section) 
+
+[How to Recover on Separate Device ](#Recover_Section) 
 
 ***
 
@@ -125,7 +127,8 @@ here Function is Called **SAMPLE_FUNCTION[FC1]
 
 PDF saved as SAMPLE_FUNCTION.pdf under "Functions" section of UserDocumentation Folder. 
 
-
+> [!IMPORTANT]  
+> if PDF name and Function name don't match , then calling Documentation will not Run. 
 
 
 5. Now Should be able to Test if Documentation and Function are properly linked but hitting "Shift+F1" on the selected function.
@@ -204,12 +207,22 @@ Alternative and much more visual option is to use the GitHub Desktop app.
 
 <img width="904" height="619" alt="image" src="https://github.com/user-attachments/assets/a51c2485-dd6b-47f2-8eb1-016cfe1793fd" />
 
-
+> [!TIP]  
 >This Method is Probs Better 
 
 4. Now Comparing local TIA portal VCI interface and online repository , the two should match. 
 
 <img width="1878" height="908" alt="image" src="https://github.com/user-attachments/assets/2ecd6278-92b4-46d6-9e68-646a83aacb1a" />
+
+------
+
+
+# Recovering From Another Device
+
+<a name="Recover_Section"></a>
+
+> [!NOTE]  
+> New Device Needs to Have Local Repo and VCI Set up in the same way as the Host Device , Preferrable also using consistent names for Folders and Repository's. 
 
 
 
