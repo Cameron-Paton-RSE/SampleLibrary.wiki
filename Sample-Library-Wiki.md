@@ -32,6 +32,8 @@
 
 [GitHub Setup  ](#GitHub_Section)
 
+[TIA Portal Setup  ](#Portal_Section)
+
 
 
 ***
@@ -173,13 +175,71 @@ Version Control interface add-in was needed for TIA Portal so that the applicati
 
 
 
+
+
+
+
 ***
 
 
 
+# TIA Portal Setup
+
+Required setup from withing the TIA Portal Application
+ 
+
+<a name="Portal_Section"></a>
+
+
+1. Open TIA Portal Project 
+
+
+<img width="505" height="547" alt="image" src="https://github.com/user-attachments/assets/d086cdf3-b527-4fb7-9409-600433c6c8bb" />
+
+
+2. Navigate to Version Control Interface and Add New
+
+
+<img width="366" height="100" alt="image" src="https://github.com/user-attachments/assets/25fe5eaf-ea67-4d02-b2a2-87809654fba1" />
+
+
+3. Hit Configure Workspace. 
 
 
 
+<img width="1054" height="207" alt="image" src="https://github.com/user-attachments/assets/e354611c-6fea-4a19-aa87-e1315148d640" />
+
+
+4. Add Git_Repository as the workspace path , also select Version Control Add-In. 
+
+
+
+<img width="685" height="557" alt="image" src="https://github.com/user-attachments/assets/02069f59-1e61-4400-8905-c219cdae51b8" />
+
+
+
+5. Can Now Drag and Drop to and From the Local Repository Folder via Workspace. 
+
+
+
+
+6. *IMPORTANT need to ensure UserDocumentation Folder ( Created In Other Steps) is saved withing the Git_Repository folder. 
+
+
+<img width="904" height="425" alt="image" src="https://github.com/user-attachments/assets/8ec3ded1-46c2-4018-ad84-905d6cf1fb90" />
+
+
+7. Back in Workspace should be able to Monitor Project and Repository , also will show if they match or not. 
+
+
+<img width="698" height="452" alt="image" src="https://github.com/user-attachments/assets/c77504b0-65c2-4f7d-9040-bfa46566b604" />
+
+<img width="941" height="287" alt="image" src="https://github.com/user-attachments/assets/e799dedf-b693-44b1-9022-fbee3c63ca22" />
+
+
+
+
+***
 
 # Example Workflow - Full Project 
 
