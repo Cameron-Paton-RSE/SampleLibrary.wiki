@@ -4,7 +4,8 @@ Website for Hosting Live Library
 
 [Goals of Website ](#Goals_Section) :heavy_plus_sign:
 [Desired Features ](#Features_Section) ✔️ 
-[Performance Goals ](#Performance_Section) ✔️ 
+[Performance Goals ](#Performance_Section) ✔️
+[Look and Feel of Website ](#Look_Section) ✔️ 
 
 
 ***
@@ -80,3 +81,12 @@ Clean PDF Display , Zoom Options
 Secure Access and Version Control . ( GitHub Hosted ) 
 
 Custom Domain ( So Can be added to RSE Intranet ) 
+
+
+***
+
+
+
+# Look and Feel of Website
+
+<a name="Look_Section"></a>
