@@ -9,9 +9,32 @@ September  | Library Comparisons Started + Sample Library    | Finalise Desired 
 October    | Final Library Decided     | Waiting on Licences and Paid Software + Verify Current Work   
 
 
+> [!NOTE]
+> To Be Used for internal RSE Use , This is a test Document for Wiki pages and test Library 
+
+
 >Currently A Good Starting Point and Proof of Concept 
 >Need to Bring In More People and Spend Some Money 
 >Important to Spend the time now so that system is set up for the future. 
+
+
+
+
+
+
+
+
+> [!IMPORTANT]
+> Work in Progress project [10/2025]
+
+> [!WARNING]
+> Only Works for Basic Library ( Not Working for Standard RSE Lib Yet) 
+
+> [!CAUTION]
+> Still Need Much More Security Before Trying on a Real Used Library 
+
+
+
 
 
 
