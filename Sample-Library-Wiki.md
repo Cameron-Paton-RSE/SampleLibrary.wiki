@@ -7,22 +7,27 @@
 
 
 ***
-## Navigation Links 
+# Wiki Page Links 
+
+
+[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki) :book:
+
+[Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background
+) :memo:
+
+
+[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page) :scroll:
+
+
+[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)  :factory:
+
+[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage) :house_with_garden:
 
 
 
-[Back to Home](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)
 
-[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
+***
 
-[Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background)
-
-[Example Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)
-
-
-
-
-----
 
 ## Internal Navigation
 
