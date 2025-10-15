@@ -19,6 +19,8 @@ Welcome to the **SampleLibrary** wiki!
 [Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
 
 
+[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
+
 
 ***
 
