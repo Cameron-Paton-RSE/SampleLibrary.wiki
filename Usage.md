@@ -4,21 +4,23 @@ How Exactly do all of these Parts tie together for one workflow ?
 # Wiki Page Links 
 
 
-[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)  
+[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki) :book:
 
 [Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background
-)
+) :memo:
 
 
-[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
+[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page) :scroll:
 
 
-[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)   :house_with_garden:
+[Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)  :factory:
+
+[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage) :house_with_garden:
 
 
 
 
-----
+***
 
 ## Internal Navigation
 
