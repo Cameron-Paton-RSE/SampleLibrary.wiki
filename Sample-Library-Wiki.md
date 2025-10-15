@@ -22,6 +22,8 @@
 
 [Version Control Interface  ](#VCI_Section)
 
+[GitHub Setup  ](#GitHub_Section)
+
 
 
 ***
@@ -62,6 +64,21 @@ Version Control interface add-in was needed for TIA Portal so that the applicati
 
 [TIA VCI Connector](https://support.industry.siemens.com/cs/document/109773999/tia-portal-add-ins?lc=en-rs&dti=0
  "VCI")
+
+***
+
+# GitHub Setup
+
+Online Repo Needs to Be Set up and Linked with the Local Git Controlled Repo. 
+
+This can be done from the command line. 
+ 
+
+<a name="GitHub_Section"></a>
+
+
+
+
 
 
 
