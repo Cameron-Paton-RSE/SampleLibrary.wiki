@@ -24,6 +24,11 @@
 
 [UDT Documentation ](#UDT_Section) 
 
+
+[Documentation Required Folders ](#Folder_Section) 
+
+
+
 [Documentation Template ](#Template_Section) 
 
 [Documentation Example ](#Example_Section) 
@@ -117,6 +122,22 @@ Saved In a Separate Frames and Covers Library (Can also be saved and Accessed fr
 
 <img width="821" height="366" alt="image" src="https://github.com/user-attachments/assets/e825592c-92dd-4c94-b8a1-187d763dd710" />
 
+
+
+---------
+# Required Documentation Folders
+<a name="Folder_Section"></a>
+
+
+For Later stages in the project the initial folder for storing user documentations must be set up. 
+
+
+<img width="327" height="458" alt="image" src="https://github.com/user-attachments/assets/576b4cf4-7ddc-46c1-a289-6c030c89d463" />
+
+
+- Here only en-US language is used. 
+
+This folder needs to be saved in the Local Repository folder later. 
 
 ---------
 # Documentation Example
