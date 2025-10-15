@@ -31,6 +31,8 @@
 
 [Lib Compare](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Library-Comparisons) 🏚️ :
 
+[GitHub Pages](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/GitHub-Pages-%E2%80%90-Web-Hosting) 🏚️ :
+
 [Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home) :house_with_garden:
 
 
