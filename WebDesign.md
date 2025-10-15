@@ -8,6 +8,8 @@ Website for Hosting Live Library
 [Look and Feel of Website ](#Look_Section) ✔️ 
 [Site Architecture ](#Site_Section) ✔️
 [Sitemap ](#Map_Section) ✔️
+[Next Steps ](#Next_Section) ✔️
+
 
 
 ***
@@ -212,3 +214,28 @@ Has Following Sections:
 
 
 <img width="897" height="839" alt="image" src="https://github.com/user-attachments/assets/d8235564-8d2f-4f1f-9f0a-b207904dad71" />
+
+
+***
+
+# Website - Next Steps 
+<a name="Next_Section"></a>
+
+
+Project Plan has been Outlined and Some of the Documentation Stages Started. 
+Need More Planning Behind The Physical Design and Implementation of the HTML Pages. 
+
+***
+
+# Design and Collaboration 
+
+
+Personally started some of the design work for the website, However this might not be the best use of time especially if we can out source to someone with more experience. 
+
+Can pass on all design and report documentations so that software engineers can be informed and kept up to date regarding design choices and further integration with the main part of the documentation project ( TIA Portal Integration ). 
+
+***
+
+Frequent Collaboration Required during the process to ensure that the Website Works but the GitHub Repo doesn’t lose any functionality. 
+
+Communication is important at all stages , so clear requirements and design choices should be documented and sent to software engineers. 
