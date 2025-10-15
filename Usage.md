@@ -141,23 +141,75 @@ PDF saved as SAMPLE_FUNCTION.pdf under "Functions" section of UserDocumentation 
 
 # How to Update GitHub from TIA Portal.  
 
-
-
 <a name="Update1_Section"></a>
+
+One method for updating online repo is using VCI add-in bult in Git Commands. 
+
+
+
+1. To add items from Local Repo to also being on GitHub page, navigate to VCI Workspace and hit add. 
+
+
+<img width="351" height="335" alt="image" src="https://github.com/user-attachments/assets/53ef0542-2c17-4dfc-8ea7-55b52ba52168" />
+
+
+
+2. Right Click and Commit. 
+
+
+<img width="326" height="276" alt="image" src="https://github.com/user-attachments/assets/ca90dba0-e9c5-4931-ba98-b7a679b6191f" />
+
+
+3. Type any Commit Comments Here. 
+
+
+<img width="426" height="281" alt="image" src="https://github.com/user-attachments/assets/cc425d93-90d3-4961-bfe4-c51cc9830666" />
+
+
+4. Can Now Push to GitHub ( Final Action that actually performs update ) 
+
+<img width="426" height="659" alt="image" src="https://github.com/user-attachments/assets/75bef944-4544-4422-a5a9-764cd54ff719" />
+
+
+5. Also options for Commit/Push on Synchronize. 
+
+<img width="1193" height="760" alt="image" src="https://github.com/user-attachments/assets/adb4dcd1-f445-4f41-b454-207ba2e9422d" />
+
+
+
+
 
 ------
 
 
 # How to Update GitHub from GitHub Desktop.  
 
-
-
 <a name="Update2_Section"></a>
 
 
+Alternative and much more visual option is to use the GitHub Desktop app. 
 
 
 
+1. Create or update any functions and Drag / Drop into Relevent Section in VCI Workspace. 
+
+2. Open GitHub Desktop app and Observe changes and History. 
+
+
+<img width="1014" height="632" alt="image" src="https://github.com/user-attachments/assets/520a9d8c-995d-47f5-919f-c5765c5ab426" />
+
+
+3. In Changes Section , Can find Newly changed or added files in the Local Repo. Here you can commit and add comments and push all from the one screen. 
+
+
+<img width="904" height="619" alt="image" src="https://github.com/user-attachments/assets/a51c2485-dd6b-47f2-8eb1-016cfe1793fd" />
+
+
+>This Method is Probs Better 
+
+4. Now Comparing local TIA portal VCI interface and online repository , the two should match. 
+
+<img width="1878" height="908" alt="image" src="https://github.com/user-attachments/assets/2ecd6278-92b4-46d6-9e68-646a83aacb1a" />
 
 
 
