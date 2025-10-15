@@ -15,7 +15,7 @@
 
 [Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)  :factory:
 
-[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage) :house_with_garden:
+[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home) :house_with_garden:
 
 
 
