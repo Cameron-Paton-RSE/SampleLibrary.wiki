@@ -17,6 +17,8 @@
 
 [Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background)
 
+[Example Usage](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Usage)
+
 
 
 
