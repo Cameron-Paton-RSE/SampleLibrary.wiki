@@ -3,7 +3,8 @@
 ***
 #Wiki Page Links 
 
-[Back to Home](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)
+[Back to Home](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)
+
 [Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)
 
 
