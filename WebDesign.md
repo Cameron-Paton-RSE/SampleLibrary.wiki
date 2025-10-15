@@ -7,6 +7,7 @@ Website for Hosting Live Library
 [Performance Goals ](#Performance_Section) ✔️
 [Look and Feel of Website ](#Look_Section) ✔️ 
 [Site Architecture ](#Site_Section) ✔️
+[Sitemap ](#Map_Section) ✔️
 
 
 ***
@@ -121,11 +122,93 @@ Automatic Screen Adjustment ( For Non Standard Screen Size )
 Should Feel Robust and Worth Using
 
 ***
+# Brand Assets and Colours
+
+<img width="531" height="295" alt="image" src="https://github.com/user-attachments/assets/a5c59e3e-d6fb-477c-8c2b-432dbdae8969" />
+
+<img width="388" height="270" alt="image" src="https://github.com/user-attachments/assets/a931e088-faa8-4012-a36d-bf99138b8b59" />
+
+
+<img width="840" height="338" alt="image" src="https://github.com/user-attachments/assets/936da8ec-e152-4221-ba81-6f5dcdea23e5" />
+
+<img width="940" height="111" alt="image" src="https://github.com/user-attachments/assets/093ce8df-97ea-4940-9ca6-f44a882c8f71" />
 
 
 
+
+***
+# Individual Page Layouts 
+
+Rough Page Designs  Needed :
+
+•	Home Page ( Nav Bar , Sections , Branding , Header and Footer) . 
+•	Documentation Category Page ( Copy Paste for Each Different Category ) .
+•	Individual Documentation Page ( PDF Embedded ) .
+•	Splash screen When Website Under Maintenance. 
+
+
+Extra Style Options : 
+
+Consistent Footer For All Webpages. 
+Basic Navigation Back to Home Page on Every Site. 
+Images ( Clickable with Alt Text When Pop Up ) 
+Animated Graphics and Text Where Appropriate ( Subtle Animation on Load ) 
+Automatic Size Scaling 
+
+***
 # Site Architecture
 
 <a name="Site_Section"></a>
 
 
+# Desired Pages 
+
+
+Pages Required : 
+
+
+•	Home Page 
+•	About Us 
+•	News and Blog Posts 
+•	Map of Locations 
+•	Documentation Home Page 
+•	Documentation Pages Tabulated ( Each Category Has own Table and Page ) 
+•	Each Category Will Have Own Page with Clickable Links for Functions. 
+•	Each Function or Block will Have Own Documentation Page. 
+•	Client Feedback Page 
+•	Past Projects Page 
+•	Contact Us Section ( For Feedback on Website and Any Required Extra Features / Fixes ) 
+•	Navigation Bars 
+•	Standard RSE Style Sheet ( For Future Use Too ) 
+•	Downloads Page ( For Templates and Ref Documents ) 
+
+
+
+# Categories for Library 
+
+UserDocumentation Folder is Saved on GitHub Repository
+
+<img width="626" height="312" alt="image" src="https://github.com/user-attachments/assets/bbb69456-f3ef-437b-829d-77a311358bbd" />
+
+Has Following Sections: 
+1.	Data Blocks 
+2.	Folders
+3.	Function Blocks
+4.	Functions 
+5.	Libraries 
+6.	Library Types
+7.	Master Copies 
+8.	Organization Blocks 
+9.	Projects 
+10.	Screens 
+
+
+***
+
+
+
+# Site Map
+<a name="Map_Section"></a>
+
+
+<img width="897" height="839" alt="image" src="https://github.com/user-attachments/assets/d8235564-8d2f-4f1f-9f0a-b207904dad71" />
