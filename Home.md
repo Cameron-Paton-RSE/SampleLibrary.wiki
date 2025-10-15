@@ -4,6 +4,16 @@ Welcome to the **SampleLibrary** wiki!
 
 
 
+***
+# Sections 
+
+* Main Wiki For Setting up Project 
+* Project Background 
+* Documentation Required 
+* Example Usage 
+* Web Design Page 
+* Library Comparisons 
+* GitHub Pages - Web Hosting 
 
 
 
