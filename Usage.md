@@ -221,8 +221,49 @@ Alternative and much more visual option is to use the GitHub Desktop app.
 
 <a name="Recover_Section"></a>
 
-> [!NOTE]  
+> [!IMPORTANT]  
 > New Device Needs to Have Local Repo and VCI Set up in the same way as the Host Device , Preferrable also using consistent names for Folders and Repository's. 
 
 
+Say we have some function created on one machine and uploaded to the online Repo. 
 
+<img width="234" height="418" alt="image" src="https://github.com/user-attachments/assets/a19c84e9-3d1e-4e92-87c7-e05ac1f91f12" />
+
+also has associated documentation added. 
+
+
+
+<img width="598" height="359" alt="image" src="https://github.com/user-attachments/assets/7df2b3f9-bcef-42d6-812a-459c35d3ab6d" />
+
+Online Repo Should contain this new function 
+
+
+<img width="422" height="779" alt="image" src="https://github.com/user-attachments/assets/20fe4a61-c044-4c87-a433-a2ccbe37ea8a" />
+
+
+
+-------
+
+
+
+
+1. Assume New User has access to GitHub Online Repo through Organization. 
+
+2. Double Check that New User has relevent software Set up and Downloaded. Create a new Blank project and ensure VCI set up. 
+
+<img width="1159" height="774" alt="image" src="https://github.com/user-attachments/assets/46eec93e-df74-4171-91d5-243ef78b65a6" />
+
+
+3. Link Local Repo and Online Repo in the same was as before ( From Command Window ) 
+
+4. From GitHub online , Hit Download on Relevent Section ( Here its PLC1 and UserDocumentation) 
+
+5. Drag and Drop these Downloads into the Git_Repository Folder (local) 
+
+6. Now in TIA Portal should be able to See that these contents now display in VCI area.
+
+7. Can Navigate through Folders and drag and Drop whatever functions are needed. 
+
+<img width="1482" height="820" alt="image" src="https://github.com/user-attachments/assets/518ed6c5-56f4-4a59-b674-8d3effb44c5e" />
+
+8. As the Functions are still linked to UserDocumentation Folder , Shift +F1 should still work for opening PDF's
