@@ -152,3 +152,16 @@ Basic Function Designed to Test Documentation and Links to GitHub
 * Waiting on FOXIT PDF Editor So that i can add more detail at the bottom of each printed PDF. 
 * Pretty Happy with the Style but needs more detail and use case examples 
 * Screenshots of How Functions/Blocks are used within a Network ( ie, Wired Examples ) 
+
+
+_______
+By looking at the Siemens documentation pages , and similar ones online I was able to create a list of all aspects that are to be included In the Documentation PDF’s. 
+
+
+* •	Brief Description of Block / Purpose 
+* •	Parameters , Types , Mem Area , Tag / Parameter Description 
+* •	Any Return Values or Expected Outputs 
+* •	Example ( Tags Used and How its Wired Up in Network ) 
+* •	Maybe a screenshot of expected outputs in Tag Tables. 
+* •	Maybe References to Projects where Function is Used. 
+
