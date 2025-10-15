@@ -1,9 +1,17 @@
 # Welcome to the SampleLibrary wiki
 
-[Git - Version Control ](#git_Section)
+
+***
+## Navigation Links 
+
+
+
+
+[Git - Version Control ](#git_Section) 
+
 [Workflow Diagram ](#Workflow_Section)
 
-
+[Version Control Interface  ](#VCI_Section)
 
 
 
@@ -22,8 +30,40 @@ Git is a free software for Local Version Control and Management, this Git Repo i
 
 
 
+[Git Download Page](https://git-scm.com/downloads
+ "Git")
 
 
+
+
+
+
+***
+
+
+
+# TIA Portal VCI
+
+Version Control Add-In for TIA Portal 
+ 
+
+<a name="VCI_Section"></a>
+
+Version Control interface add-in was needed for TIA Portal so that the application can communicate back and fourth with the Local Repo. 
+
+[TIA VCI Connector](https://support.industry.siemens.com/cs/document/109773999/tia-portal-add-ins?lc=en-rs&dti=0
+ "VCI")
+
+
+
+
+
+
+
+
+
+
+***
 
 
 
@@ -36,3 +76,8 @@ A Rough Diagram of the proposed full system workflow is shown below :
 
 ### Sample Library to Test Functionality of GitHub Linked Repo for TIA Portal. 
 ![Proposed](https://github.com/user-attachments/assets/26980ffc-5887-43e6-9903-02fc6fb96f36)
+
+
+
+
+
