@@ -27,6 +27,10 @@ How Exactly do all of these Parts tie together for one workflow ?
 
 [Adding Documentation ](#DocU_Section) 
 
+[Update Online Repo from Inside TIA](#Update1_Section) 
+
+[Update Online Repo from GitHub Desktop](#Update2_Section) 
+
 ***
 
 
@@ -131,6 +135,28 @@ PDF saved as SAMPLE_FUNCTION.pdf under "Functions" section of UserDocumentation 
 <img width="505" height="989" alt="image" src="https://github.com/user-attachments/assets/9976842a-e6aa-4083-ada7-bd90b98622c3" />
 
 ------
+
+
+
+
+# How to Update GitHub from TIA Portal.  
+
+
+
+<a name="Update1_Section"></a>
+
+------
+
+
+# How to Update GitHub from GitHub Desktop.  
+
+
+
+<a name="Update2_Section"></a>
+
+
+
+
 
 
 
