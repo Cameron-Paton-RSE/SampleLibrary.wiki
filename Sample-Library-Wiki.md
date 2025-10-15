@@ -10,7 +10,13 @@
 ## Navigation Links 
 
 
-[Back to Home Page ](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki)
+
+[Back to Home](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)
+
+[Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
+
+[Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background)
+
 
 
 
