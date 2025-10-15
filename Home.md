@@ -5,7 +5,7 @@ Welcome to the **SampleLibrary** wiki!
 #Wiki Page Links 
 
 
-[Main Wiki](full-URL-of-wiki-page)
+[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)
 
 
 
