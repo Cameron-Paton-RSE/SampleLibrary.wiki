@@ -29,6 +29,8 @@
 
 [Web Design Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/WebDesign)  :globe_with_meridians:
 
+[Lib Compare](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home) :house_with_garden:
+
 [Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home) :house_with_garden:
 
 
