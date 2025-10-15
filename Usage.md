@@ -4,7 +4,7 @@ How Exactly do all of these Parts tie together for one workflow ?
 # Wiki Page Links 
 
 
-[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)
+[Main Wiki](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Sample-Library-Wiki)  
 
 [Project Background](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Project-Background
 )
@@ -13,7 +13,7 @@ How Exactly do all of these Parts tie together for one workflow ?
 [Documentation Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Documentation-Page)
 
 
-[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)
+[Home Page](https://github.com/Cameron-Paton-RSE/SampleLibrary/wiki/Home)   :house_with_garden:
 
 
 
@@ -22,16 +22,16 @@ How Exactly do all of these Parts tie together for one workflow ?
 
 ## Internal Navigation
 
-[Add or Edit Function ](#EditAdd_Section) 
+[Add or Edit Function ](#EditAdd_Section) :heavy_plus_sign:
 
 
-[Adding Documentation ](#DocU_Section) 
+[Adding Documentation ](#DocU_Section) :notebook_with_decorative_cover:
 
-[Update Online Repo from Inside TIA](#Update1_Section) 
+[Update Online Repo from Inside TIA](#Update1_Section) :recycle:
 
-[Update Online Repo from GitHub Desktop](#Update2_Section) 
+[Update Online Repo from GitHub Desktop](#Update2_Section) :recycle:
 
-[How to Recover on Separate Device ](#Recover_Section) 
+[How to Recover on Separate Device ](#Recover_Section) :computer:
 
 ***
 
