@@ -22,6 +22,18 @@ Basic Website was designed , whilst waiting on Software for Other Stages in the 
 
 
 ---------------
+> [!NOTE]  
+> Could continue to develop web site from scratch but it may be a better use of time if this job was shared with more people. 
 
-Could continue to develop web site from scratch but it may be a better use of time if this job was shared with more people. 
+
+----------
+
+
+Sample Pages Created for Proof of Concept and to See if PDF Embedding Was Possible. 
+
+
+<img width="1618" height="904" alt="image" src="https://github.com/user-attachments/assets/44146ee5-d1cf-4d65-9a7f-a424ecd14730" />
+
+
+<img width="1872" height="884" alt="image" src="https://github.com/user-attachments/assets/dddb061b-af24-471e-9149-c8e674de863b" />
 
