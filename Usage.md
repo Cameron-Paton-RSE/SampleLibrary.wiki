@@ -122,6 +122,14 @@ here Function is Called **SAMPLE_FUNCTION[FC1]
 PDF saved as SAMPLE_FUNCTION.pdf under "Functions" section of UserDocumentation Folder. 
 
 
+
+
+5. Now Should be able to Test if Documentation and Function are properly linked but hitting "Shift+F1" on the selected function.
+
+
+
+<img width="505" height="989" alt="image" src="https://github.com/user-attachments/assets/9976842a-e6aa-4083-ada7-bd90b98622c3" />
+
 ------
 
 
